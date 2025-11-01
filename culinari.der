@@ -1,0 +1,36 @@
+ENTIDADE USUARIOS
+- id (PK)
+- nome
+- email
+- senha
+- foto_perfil
+
+ENTIDADE RECEITAS
+- id (PK)
+- id_usuario (FK → usuarios.id)
+- titulo
+- categoria
+- tempo_preparo
+- tempo_cozimento
+- rendimento
+- imagem
+- data_criacao
+
+ENTIDADE FAVORITOS
+- id (PK)
+- id_usuario (FK → usuarios.id)
+- id_receita (FK → receitas.id)
+
+ENTIDADE AVALIACOES
+- id (PK)
+- id_usuario (FK → usuarios.id)
+- id_receita (FK → receitas.id)
+- comentario
+- data
+
+RELACIONAMENTOS
+- usuarios 1:N receitas
+- usuarios 1:N favoritos
+- usuarios 1:N avaliacoes
+- receitas 1:N favoritos
+- receitas 1:N avaliacoes
